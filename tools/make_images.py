@@ -25,7 +25,7 @@ def gen(prompt, size, quality, background=None):
         with urllib.request.urlopen(req, timeout=300) as r:
             d = json.load(r)
     except urllib.error.HTTPError as e:
-        msg = e.read().decode("utf-8", "replace")[:800]
+        msg = " ".join(e.read().decode("utf-8", "replace").split())[:600]
         print(f"::error::OpenAI API error {e.code} ({body['model']}): {msg}", flush=True)
         if body["model"] != "gpt-image-1-mini" and e.code in (400, 403, 404):
             os.environ["IMAGE_MODEL"] = "gpt-image-1-mini"
