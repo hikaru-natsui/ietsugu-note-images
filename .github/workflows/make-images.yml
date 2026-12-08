@@ -1,0 +1,39 @@
+name: note画像を作る
+on:
+  push:
+    paths: ["requests/*.json"]
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "requests/<日付>.json の日付（例 2026-12-09）"
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: make-images
+  cancel-in-progress: false
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - name: 対象の日付
+        run: |
+          if [ -n "${{ github.event.inputs.date }}" ]; then echo "DATES=${{ github.event.inputs.date }}" >> $GITHUB_ENV;
+          else echo "DATES=$(git diff --name-only HEAD~1 HEAD -- requests | sed -E 's#requests/(.*)\.json#\1#' | tr '\n' ' ')" >> $GITHUB_ENV; fi
+      - name: 準備（日本語フォント・ブラウザ）
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-cjk >/dev/null
+          pip install -q playwright pillow && python -m playwright install --with-deps chromium >/dev/null
+      - name: 画像を作る
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: for d in $DATES; do python3 tools/make_images.py "$d"; done
+      - name: 保存
+        run: |
+          git config user.name "note-images-bot"; git config user.email "note-images-bot@users.noreply.github.com"
+          git add images; git diff --cached --quiet && exit 0
+          git commit -m "画像を追加: $DATES"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done; exit 1
