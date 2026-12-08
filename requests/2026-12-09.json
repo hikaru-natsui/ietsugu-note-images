@@ -1,11 +1,52 @@
 {
-  "quality": "medium",
+  "quality": "high",
   "bg_scene": "A cozy bright Japanese living room with a wooden dining table, a few neatly arranged documents and a calculator on the table, a cup of tea, sunlight through lace curtains",
-  "header": {"title_lines": ["リースバックの見積もり", "4つの物差しで比べる"], "bullets": ["手元に残るお金", "払える家賃", "住める期間と買い戻し"]},
-  "diagram": {"heading_a": "見積もりは", "heading_b": "4つの物差しで", "items": [
-    {"label": "手元に残る", "note": "売却額−ローン−諸費用", "icon": "a coin purse with a few coins"},
-    {"label": "払える家賃", "note": "先に上限を決める", "icon": "a small house with a calendar"},
-    {"label": "住める期間", "note": "普通借家か定期借家か", "icon": "a wall clock and a house key"},
-    {"label": "買い戻し", "note": "金額と期限を書面で", "icon": "a document with a signature and a pen"}]},
-  "checklist": {"heading_a": "契約の前に", "heading_b": "ここを確認", "items": ["手元に残る金額（内訳つき）", "毎月の家賃と見直しの条件", "契約の種類と住める期間", "買い戻しの可否・金額・期限", "説明を書面でもらえるか"]}
+  "header": {
+    "title_lines": [
+      "リースバックの見積もり",
+      "4つの物差しで比べる"
+    ],
+    "bullets": [
+      "手元に残るお金",
+      "払える家賃",
+      "住める期間と買い戻し"
+    ]
+  },
+  "diagram": {
+    "heading_a": "見積もりは",
+    "heading_b": "4つの物差しで",
+    "items": [
+      {
+        "label": "手元に残る",
+        "note": "売却額−ローン−諸費用",
+        "icon": "a coin purse with a few coins"
+      },
+      {
+        "label": "払える家賃",
+        "note": "先に上限を決める",
+        "icon": "a small house with a calendar"
+      },
+      {
+        "label": "住める期間",
+        "note": "普通借家か定期借家か",
+        "icon": "a wall clock and a house key"
+      },
+      {
+        "label": "買い戻し",
+        "note": "金額と期限を書面で",
+        "icon": "a document with a signature and a pen"
+      }
+    ]
+  },
+  "checklist": {
+    "heading_a": "契約の前に",
+    "heading_b": "ここを確認",
+    "items": [
+      "手元に残る金額（内訳つき）",
+      "毎月の家賃と見直しの条件",
+      "契約の種類と住める期間",
+      "買い戻しの可否・金額・期限",
+      "説明を書面でもらえるか"
+    ]
+  }
 }
