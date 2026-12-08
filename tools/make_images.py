@@ -2,7 +2,7 @@
 1) 背景写真・アイコンを OpenAI 画像生成で作る（文字なし）
 2) 文字・ロゴを HTML で重ねて PNG にする（日本語の文字崩れを防ぐ）
 """
-import base64, io, json, os, pathlib, sys, urllib.request
+import base64, io, json, os, pathlib, sys, urllib.error, urllib.request
 from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -21,8 +21,17 @@ def gen(prompt, size, quality, background=None):
         body["background"] = background
     req = urllib.request.Request(API, data=json.dumps(body).encode(), headers={
         "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"})
-    with urllib.request.urlopen(req, timeout=300) as r:
-        d = json.load(r)
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            d = json.load(r)
+    except urllib.error.HTTPError as e:
+        msg = e.read().decode("utf-8", "replace")[:800]
+        print(f"OpenAI API error {e.code}: {msg}", flush=True)
+        if body["model"] != "gpt-image-1-mini" and e.code in (400, 403, 404):
+            os.environ["IMAGE_MODEL"] = "gpt-image-1-mini"
+            print("gpt-image-1-mini で再試行します", flush=True)
+            return gen(prompt, size, quality, background)
+        raise
     return base64.b64decode(d["data"][0]["b64_json"])
 
 
