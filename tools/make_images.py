@@ -14,25 +14,31 @@ STYLE = ("Bright, warm, airy Japanese home interior photograph, soft natural day
 API = "https://api.openai.com/v1/images/generations"
 
 
+MODELS = [m for m in [os.environ.get("IMAGE_MODEL"), "gpt-image-2.6-flare", "gpt-image-2.5-flare", "gpt-image-2"] if m]
+
+
 def gen(prompt, size, quality, background=None):
-    body = {"model": os.environ.get("IMAGE_MODEL", "gpt-image-1"), "prompt": prompt, "size": size,
-            "quality": quality, "n": 1}
-    if background:
-        body["background"] = background
-    req = urllib.request.Request(API, data=json.dumps(body).encode(), headers={
-        "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"})
-    try:
-        with urllib.request.urlopen(req, timeout=300) as r:
-            d = json.load(r)
-    except urllib.error.HTTPError as e:
-        msg = " ".join(e.read().decode("utf-8", "replace").split())[:600]
-        print(f"::error::OpenAI API error {e.code} ({body['model']}): {msg}", flush=True)
-        if body["model"] != "gpt-image-1-mini" and e.code in (400, 403, 404):
-            os.environ["IMAGE_MODEL"] = "gpt-image-1-mini"
-            print("gpt-image-1-mini で再試行します", flush=True)
-            return gen(prompt, size, quality, background)
-        raise
-    return base64.b64decode(d["data"][0]["b64_json"])
+    """モデル名の変更（旧モデルの終了）や透明背景の非対応に備えて、順に試す"""
+    last = None
+    for model in MODELS:
+        for bgopt in ([background, None] if background else [None]):
+            body = {"model": model, "prompt": prompt, "size": size, "quality": quality, "n": 1}
+            if bgopt:
+                body["background"] = bgopt
+            req = urllib.request.Request(API, data=json.dumps(body).encode(), headers={
+                "Authorization": "Bearer " + os.environ["OPENAI_API_KEY"], "Content-Type": "application/json"})
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r:
+                    d = json.load(r)
+                print(f"generated with {model} background={bgopt}", flush=True)
+                return base64.b64decode(d["data"][0]["b64_json"])
+            except urllib.error.HTTPError as e:
+                msg = " ".join(e.read().decode("utf-8", "replace").split())[:600]
+                print(f"::warning::OpenAI API error {e.code} ({model}, background={bgopt}): {msg}", flush=True)
+                last = e
+                if e.code not in (400, 404):
+                    raise
+    raise last
 
 
 def logo_png(out):
