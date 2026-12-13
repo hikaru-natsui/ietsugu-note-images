@@ -1,0 +1,48 @@
+{
+  "quality": "high",
+  "bg_scene": "A bright modern Japanese condominium living room with large windows, pale wood furniture, tidy papers on the dining table, warm morning sunlight, apartment buildings softly out of focus outside",
+  "header": {
+    "title_lines": [
+      "マンションの費用",
+      "売却後は誰が払う？"
+    ],
+    "bullets": [
+      "管理費・修繕積立金",
+      "固定資産税の精算",
+      "家賃と駐車場の条件"
+    ]
+  },
+  "diagram": {
+    "heading_a": "売却したあと",
+    "heading_b": "誰が何を払う？",
+    "items": [
+      {
+        "label": "管理費など",
+        "note": "原則は所有者が負担",
+        "icon": "a small modern apartment building with a maintenance wrench"
+      },
+      {
+        "label": "固定資産税",
+        "note": "１月１日の所有者に課税",
+        "icon": "a small calendar with a paper tax bill, without text"
+      },
+      {
+        "label": "毎月の家賃",
+        "note": "借りる人が負担",
+        "icon": "a house key next to a coin purse"
+      }
+    ]
+  },
+  "checklist": {
+    "heading_a": "契約の前に",
+    "heading_b": "ここを確認",
+    "items": [
+      "管理費・修繕積立金の滞納",
+      "家賃以外に毎月払う費用",
+      "固定資産税の精算方法",
+      "駐車場・駐輪場の利用条件",
+      "契約期間・更新・買い戻し"
+    ]
+  },
+  "run": 1
+}
