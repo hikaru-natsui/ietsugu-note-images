@@ -1,0 +1,12 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A calm bright Japanese living room in the morning, a wooden table with a rental contract document, reading glasses and a cup of green tea, a house key on the table, soft sunlight through lace curtains",
+  "header": {"title_lines": ["持ち主が変わっても", "住み続けられる？"], "bullets": ["借りる契約は引き継ぎが基本", "定期借家は期間に注意", "買い戻しは書面で確認"]},
+  "diagram": {"heading_a": "持ち主が変わったら", "heading_b": "ここを見る", "items": [
+    {"label": "借りる契約", "note": "新しい持ち主へ引き継ぎ", "icon": "a house key handed from one hand to another"},
+    {"label": "契約の種類", "note": "定期借家は更新なし", "icon": "a wall calendar with a house"},
+    {"label": "家賃の支払先", "note": "書面の連絡で確認", "icon": "an envelope with a document"},
+    {"label": "買い戻し", "note": "条件と扱いを書面で", "icon": "a document with a signature and a pen"}]},
+  "checklist": {"heading_a": "契約の前に", "heading_b": "ここを確認", "items": ["定期借家か普通借家か", "契約期間と更新・再契約の条件", "持ち主が変わった時の連絡方法", "買い戻しの約束の扱い", "オーナーが家を担保にする予定"]}
+}
