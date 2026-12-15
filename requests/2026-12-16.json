@@ -1,0 +1,12 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A calm bright Japanese living room in the morning, a wooden table with a household budget notebook, a simple calculator, reading glasses and a cup of green tea, soft sunlight through lace curtains",
+  "header": {"title_lines": ["リースバックの家賃", "払い続けられる？"], "bullets": ["月の額と年数で考える", "途中で上がることもある", "売却代金との関係を聞く"]},
+  "diagram": {"heading_a": "家賃が払えるか", "heading_b": "この順で考える", "items": [
+    {"label": "家賃に回す額", "note": "収入から生活費を引く", "icon": "a wallet with coins"},
+    {"label": "補える金額", "note": "売ったお金の使い道", "icon": "a piggy bank"},
+    {"label": "家賃の合計", "note": "月の額×12×住む年数", "icon": "a calculator"},
+    {"label": "比べる", "note": "受け取る金額と比べる", "icon": "a balance scale"}]},
+  "checklist": {"heading_a": "契約の前に", "heading_b": "ここを確認", "items": ["家賃の額と払い方", "家賃が上がる条件", "契約の種類と期間", "家賃の何か月分か", "解約の決まり"]}
+}
