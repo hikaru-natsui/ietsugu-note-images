@@ -1,0 +1,12 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A calm bright Japanese living room in the afternoon, a wooden table with neatly stacked paper documents, a pen, a notebook and a cup of green tea, soft sunlight through lace curtains",
+  "header": {"title_lines": ["リースバック", "すぐ決めなくていい？"], "bullets": ["売買は無条件で取り消せない", "書面を集めて比べる", "家族と話してから決める"]},
+  "diagram": {"heading_a": "決める前に", "heading_b": "この順で進める", "items": [
+    {"label": "書面をもらう", "note": "条件を持ち帰る", "icon": "a paper document"},
+    {"label": "比べる", "note": "同じ項目で並べる", "icon": "a balance scale"},
+    {"label": "家族と話す", "note": "材料を見せて相談", "icon": "a family at a table"},
+    {"label": "決める", "note": "納得してから返事", "icon": "a check mark"}]},
+  "checklist": {"heading_a": "契約の前に", "heading_b": "ここを確認", "items": ["条件を書面で受け取る", "手付金と違約金の決まり", "家賃を払える年数", "期間後の住まい", "家族への相談"]}
+}
