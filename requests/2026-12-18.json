@@ -1,0 +1,11 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A calm bright Japanese living room in the morning, a wooden table with a calculator, a notebook with simple handwritten numbers, reading glasses and a cup of tea, soft sunlight through sheer curtains",
+  "header": {"title_lines": ["リースバックの売却額", "相場より低め？"], "bullets": ["相場を自分で調べる", "金額の根拠を聞く", "家賃の合計と比べる"]},
+  "diagram": {"heading_a": "相場を", "heading_b": "確かめる3つの方法", "items": [
+    {"label": "公的情報", "note": "近い物件の取引価格", "icon": "a map with a pin"},
+    {"label": "複数に聞く", "note": "同じ項目で比べる", "icon": "a balance scale"},
+    {"label": "根拠を聞く", "note": "金額の理由を確認", "icon": "a question mark speech bubble"}]},
+  "checklist": {"heading_a": "契約の前に", "heading_b": "ここを確認", "items": ["売却額の根拠", "一般の売却との差", "手残りと家賃の合計", "家賃・期間・更新の条件", "買い戻しの金額と期限"]}
+}
