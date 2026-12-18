@@ -1,0 +1,11 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A warm bright Japanese living room in the afternoon, a parent and adult child sitting side by side at a low wooden table looking at documents together, cups of green tea, soft sunlight through shoji screens, faces not shown",
+  "header": {"title_lines": ["リースバック", "家族にどう話す？"], "bullets": ["家の名義を確かめる", "判断する力のこと", "材料をそろえて相談"]},
+  "diagram": {"heading_a": "家族と", "heading_b": "確かめたい3つのこと", "items": [
+    {"label": "名義", "note": "共有なら全員の同意", "icon": "a house with a document"},
+    {"label": "判断する力", "note": "後見なら裁判所の許可", "icon": "a courthouse building"},
+    {"label": "相続", "note": "家は引き継げなくなる", "icon": "two people talking with speech bubbles"}]},
+  "checklist": {"heading_a": "契約の前に", "heading_b": "ここを確認", "items": ["名義と共有の人", "ローンに関わる家族", "家を継ぐつもりの家族", "条件の書面を一緒に見る", "亡くなったとき・退去のとき"]}
+}
