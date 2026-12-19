@@ -1,0 +1,12 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A calm bright Japanese dining room in the morning, a notebook with a handwritten list and a pen on a wooden table, a cup of tea, soft sunlight through a window, no people",
+  "header": {"title_lines": ["リースバックの", "相談前に決めること"], "bullets": ["必要な金額と家賃の上限", "住みたい年数と買い戻し", "条件は書面で確かめる"]},
+  "diagram": {"heading_a": "相談の前に", "heading_b": "決めておきたい5つ", "items": [
+    {"label": "必要な額", "note": "何にいくら使うか", "icon": "a wallet with coins"},
+    {"label": "家賃上限", "note": "無理なく払える額", "icon": "a calendar with a yen sign"},
+    {"label": "住む年数", "note": "契約の種類が変わる", "icon": "a house with a clock"},
+    {"label": "買い戻し", "note": "価格と期限を確認", "icon": "a key with a document"}]},
+  "checklist": {"heading_a": "契約の前に", "heading_b": "ここを確認", "items": ["家賃を見直すルール", "契約の種類と期間・更新", "買い戻しの価格と期限", "修理費と退去時の費用", "家族と条件を一緒に見る"]}
+}
