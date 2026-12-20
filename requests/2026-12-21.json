@@ -1,0 +1,47 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A bright and calm Japanese living room with a small dog resting on a soft mat near a window, pale wood furniture, a clean table with a closed notebook, warm natural morning light",
+  "header": {
+    "title_lines": [
+      "リースバック後も",
+      "ペットと暮らせる？"
+    ],
+    "bullets": [
+      "今いるペットの飼育条件",
+      "貸主の承諾を書面で確認",
+      "費用と住める期間も確認"
+    ]
+  },
+  "diagram": {
+    "heading_a": "売る前に確認",
+    "heading_b": "ペットの飼育条件",
+    "items": [
+      {
+        "label": "飼育の範囲",
+        "note": "種類や頭数を確認",
+        "icon": "a dog and cat with a small paw print"
+      },
+      {
+        "label": "貸主の承諾",
+        "note": "どの書面にあるか確認",
+        "icon": "a contract document and a pen"
+      },
+      {
+        "label": "費用と期間",
+        "note": "追加費用と住める期間",
+        "icon": "a calculator next to a wall calendar"
+      }
+    ]
+  },
+  "checklist": {
+    "heading_a": "契約前に",
+    "heading_b": "ここを確認",
+    "items": [
+      "今いるペットの飼育条件",
+      "貸主の承諾と飼育ルール",
+      "追加費用と退去時の精算",
+      "住める期間と更新の条件"
+    ]
+  }
+}
