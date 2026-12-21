@@ -1,0 +1,53 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A bright and calm Japanese dining room with a wooden table, a household notebook, a calculator and a few envelopes neatly arranged, soft natural morning light through a window",
+  "header": {
+    "title_lines": [
+      "ローン返済が増えたら",
+      "まず何を見直す？"
+    ],
+    "bullets": [
+      "住まいの費用を全部書き出す",
+      "返済の変わり方を契約で確認",
+      "遅れる前に金融機関へ相談"
+    ]
+  },
+  "diagram": {
+    "heading_a": "書き出したい",
+    "heading_b": "住まいの費用",
+    "items": [
+      {
+        "label": "ローン返済",
+        "note": "毎月とボーナス払い",
+        "icon": "a house with a coin"
+      },
+      {
+        "label": "管理費など",
+        "note": "管理費と修繕積立金",
+        "icon": "an apartment building"
+      },
+      {
+        "label": "税金・保険",
+        "note": "月あたりにそろえる",
+        "icon": "a tax document and an umbrella"
+      },
+      {
+        "label": "修理の予定",
+        "note": "これからの修理費用",
+        "icon": "a toolbox"
+      }
+    ]
+  },
+  "checklist": {
+    "heading_a": "契約前に",
+    "heading_b": "ここを確認",
+    "items": [
+      "住まいの費用の月あたり合計",
+      "金利が上がったときの返済額",
+      "金融機関に相談したか",
+      "売却代金でローンを返せるか",
+      "家賃・期間・更新の条件"
+    ]
+  }
+}
