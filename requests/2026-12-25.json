@@ -1,0 +1,48 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A tidy bright Japanese kitchen with a sink and a wall mounted water heater control panel without readable text, a closed notebook on the counter, soft daylight, no people",
+  "header": {
+    "title_lines": [
+      "売った家の給湯器",
+      "故障したら誰に連絡？"
+    ],
+    "bullets": [
+      "借りて使える設備か",
+      "故障時の連絡先",
+      "点検や修理の費用負担"
+    ]
+  },
+  "diagram": {
+    "heading_a": "故障への備え",
+    "heading_b": "契約前に確認",
+    "items": [
+      {
+        "label": "設備の記載",
+        "note": "給湯器が一覧にあるか",
+        "icon": "a household water heater and checklist"
+      },
+      {
+        "label": "連絡と手配",
+        "note": "窓口と手配する人",
+        "icon": "a phone and a tool bag"
+      },
+      {
+        "label": "費用の負担",
+        "note": "点検と修理の費用",
+        "icon": "a simple receipt and a wrench"
+      }
+    ]
+  },
+  "checklist": {
+    "heading_a": "契約前に",
+    "heading_b": "ここを確認",
+    "items": [
+      "給湯器の記載",
+      "通常時と時間外の連絡先",
+      "点検や修理を手配する人",
+      "点検・修理・交換の費用負担",
+      "自分で手配する場合の精算"
+    ]
+  }
+}
