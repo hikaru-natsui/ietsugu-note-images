@@ -1,0 +1,48 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "Bright Japanese living room with neatly arranged unsigned documents, a wooden table and small house keys, calm natural winter daylight, no people, no readable text",
+  "header": {
+    "title_lines": [
+      "売る前の火災保険",
+      "何を確かめる？"
+    ],
+    "bullets": [
+      "建物と家財を分けて確認",
+      "貸主への賠償を確認",
+      "切り替えの日程を確認"
+    ]
+  },
+  "diagram": {
+    "heading_a": "売る前に確認",
+    "heading_b": "火災保険の条件",
+    "items": [
+      {
+        "label": "補償の対象",
+        "note": "建物と家財を確認",
+        "icon": "a house and a simple chair"
+      },
+      {
+        "label": "貸主へ賠償",
+        "note": "対象となる事故を確認",
+        "icon": "a shield and a rental contract"
+      },
+      {
+        "label": "切り替え",
+        "note": "補償の開始と終了",
+        "icon": "a calendar next to house keys"
+      }
+    ]
+  },
+  "checklist": {
+    "heading_a": "契約前に",
+    "heading_b": "ここを確認",
+    "items": [
+      "現在の補償対象",
+      "賃貸契約で必要な補償",
+      "家財と賠償の対象事故",
+      "補償が終わる日と始まる日",
+      "保険料と更新の時期"
+    ]
+  }
+}
