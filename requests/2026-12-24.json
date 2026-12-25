@@ -1,0 +1,48 @@
+{
+  "quality": "high",
+  "run": 1,
+  "bg_scene": "A quiet bright Japanese living room with a wooden dining table, a notebook, an unmarked calendar and house keys, soft winter daylight, no people",
+  "header": {
+    "title_lines": [
+      "リースバック後",
+      "家を買い戻せる？"
+    ],
+    "bullets": [
+      "約束はどの書面にあるか",
+      "価格と申出期限を確認",
+      "住める期間も確認"
+    ]
+  },
+  "diagram": {
+    "heading_a": "売る前に確認",
+    "heading_b": "買い戻しの条件",
+    "items": [
+      {
+        "label": "約束の書面",
+        "note": "どの条項にあるか",
+        "icon": "an unsigned contract with a pen"
+      },
+      {
+        "label": "価格の確認",
+        "note": "金額や計算方法を確認",
+        "icon": "a calculator and a blank sheet"
+      },
+      {
+        "label": "期限の確認",
+        "note": "申出と支払の日を確認",
+        "icon": "a calendar and a house key"
+      }
+    ]
+  },
+  "checklist": {
+    "heading_a": "契約前に",
+    "heading_b": "ここを確認",
+    "items": [
+      "買い戻しの約束がある書面",
+      "価格や計算方法",
+      "申出期限と支払期限",
+      "貸主が変わるときの扱い",
+      "買い戻せない場合の居住期間"
+    ]
+  }
+}
